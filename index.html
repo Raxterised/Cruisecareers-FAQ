@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recruitment FAQ</title>
+  <meta name="description" content="Cruise Careers FAQ – Everything you want to know about applying for a cruise ship job." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --accent:#60a5fa;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+      --radius2:12px;
+      --chip:#16233a;
+      --chipOn:#1f3b67;
+      --focus: 0 0 0 3px rgba(96,165,250,.35);
+      --max: 1100px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background: radial-gradient(1000px 500px at 10% 0%, rgba(96,165,250,.15), transparent 50%),
+                  radial-gradient(1000px 500px at 90% 20%, rgba(52,211,153,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 16px 44px;}
+    header{display:flex; gap:14px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; margin-bottom:18px;}
+    .brand{display:flex; flex-direction:column; gap:6px; min-width:min(560px, 100%);}
+    h1{margin:0; font-size: clamp(22px, 3vw, 30px); letter-spacing:.2px;}
+    .sub{color:var(--muted); margin:0; font-size:14px;}
+
+    .controls{display:flex; gap:10px; align-items:center; flex-wrap:wrap; width:100%; margin: 14px 0 10px;}
+    .search{
+      flex: 1 1 320px;
+      display:flex; gap:10px; align-items:center;
+      background: rgba(255,255,255,.04);
+      border:1px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+    }
+    .search input{width:100%; background:transparent; border:0; outline:none; color:var(--text); font-size:14px;}
+    .search input::placeholder{color: rgba(229,231,235,.55)}
+    .kbd{
+      font-family:var(--mono);
+      color: rgba(229,231,235,.65);
+      font-size:12px;
+      border:1px solid var(--border);
+      padding:3px 8px;
+      border-radius: 999px;
+      user-select:none;
+    }
+    .btn{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      padding:10px 12px;
+      border-radius:999px;
+      cursor:pointer;
+      font-size: 13px;
+    }
+    .btn:hover{background: rgba(255,255,255,.07)}
+    .btn:focus{outline:none; box-shadow:var(--focus)}
+    .btn.primary{border-color: rgba(96,165,250,.45)}
+    .btn.danger{border-color: rgba(248,113,113,.45)}
+
+    .chips{display:flex; gap:8px; flex-wrap:wrap; margin: 12px 0 16px;}
+    .chip{
+      border:1px solid var(--border);
+      background: var(--chip);
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 999px;
+      cursor:pointer;
+      font-size: 13px;
+      transition: transform .08s ease;
+      user-select:none;
+    }
+    .chip:hover{transform: translateY(-1px)}
+    .chip[aria-pressed="true"]{background: var(--chipOn); border-color: rgba(96,165,250,.35);}
+
+    .meta{display:flex; gap:10px; align-items:center; flex-wrap:wrap; color:var(--muted); font-size:13px; margin: 6px 0 18px;}
+    .pill{border:1px solid var(--border); padding:6px 10px; border-radius:999px; background: rgba(255,255,255,.03);}
+
+    .grid{display:grid; grid-template-columns:1fr; gap:12px;}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+    }
+    .cardHead{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; padding: 14px 14px 10px; border-bottom: 1px solid rgba(255,255,255,.06);}
+    .cat{
+      font-size: 12px;
+      color: rgba(229,231,235,.70);
+      background: rgba(96,165,250,.10);
+      border: 1px solid rgba(96,165,250,.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space:nowrap;
+      margin-top:2px;
+    }
+    .cardTitle{margin:0; font-size:15px; line-height:1.35;}
+    .cardBody{padding: 0 14px 12px;}
+
+    details{padding: 12px 14px 12px;}
+    details + details{border-top: 1px solid rgba(255,255,255,.06)}
+    summary{
+      list-style:none;
+      cursor:pointer;
+      display:flex; align-items:flex-start; gap:10px;
+      padding: 10px 10px;
+      border-radius: var(--radius2);
+    }
+    summary::-webkit-details-marker{display:none}
+    summary:hover{background: rgba(255,255,255,.04)}
+    summary:focus{outline:none; box-shadow: var(--focus)}
+    .q{flex:1; font-weight:650; letter-spacing:.1px;}
+    .chev{
+      width: 18px; height: 18px; margin-top: 2px;
+      border: 2px solid rgba(229,231,235,.55);
+      border-left:0; border-top:0;
+      transform: rotate(-45deg);
+      transition: transform .15s ease;
+      border-radius: 2px;
+      opacity: .9;
+    }
+    details[open] .chev{transform: rotate(45deg); margin-top: 6px;}
+    .a{margin: 10px 10px 4px; color: rgba(229,231,235,.90); font-size: 14px;}
+    .a ul{margin:8px 0 0 18px}
+    .a li{margin: 6px 0}
+
+    .tools{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin: 8px 10px 2px; color: var(--muted); font-size: 12px;}
+    .tools a{
+      color: rgba(229,231,235,.75);
+      border: 1px solid rgba(255,255,255,.10);
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+    }
+    .tools a:hover{color:var(--text); text-decoration:none; border-color: rgba(96,165,250,.30)}
+
+    .empty{padding: 18px 14px; color: var(--muted); background: rgba(255,255,255,.03); border: 1px dashed rgba(255,255,255,.15); border-radius: var(--radius);}
+
+    footer{margin-top: 18px; color: var(--muted); font-size: 13px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 14px;}
+    .notice{
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(96,165,250,.25);
+      background: rgba(96,165,250,.08);
+      color: rgba(229,231,235,.92);
+    }
+    .notice strong{color: rgba(255,255,255,.95)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Recruitment FAQ</h1>
+        <p class="sub">Cruise Careers FAQ – Everything you want to know about applying for a cruise ship job</p>
+      </div>
+    </header>
+
+    <div class="controls" role="search">
+      <div class="search" aria-label="Search FAQs">
+        <span aria-hidden="true">🔎</span>
+        <input id="searchInput" type="search" placeholder="Search… e.g., ‘Hot Jobs’, ‘EIF’, ‘PEME’, ‘employee ID’, ‘visa’" autocomplete="off" />
+        <span class="kbd" title="Keyboard shortcut">/</span>
+      </div>
+      <button class="btn primary" id="expandAllBtn" type="button">Expand all</button>
+      <button class="btn" id="collapseAllBtn" type="button">Collapse all</button>
+      <button class="btn danger" id="resetBtn" type="button">Reset</button>
+    </div>
+
+    <div class="meta" aria-live="polite">
+      <span class="pill"><span id="countShown">0</span> shown</span>
+      <span class="pill"><span id="countTotal">0</span> total</span>
+      <span class="pill">Tip: press <span class="kbd">/</span> to jump to search</span>
+    </div>
+
+    <div class="chips" id="chipBar" aria-label="Filter by category"></div>
+    <main class="grid" id="faqRoot" aria-label="FAQ results"></main>
+
+<section id='staticFallback' class='card' style='margin-top:12px'>
+<div class='cardHead'><div><div class='cat'>Static view</div><h2 class='cardTitle'>FAQ (works even if scripts are blocked)</h2></div></div>
+<div class='cardBody'>
+<p class='a' style='margin:14px 10px 10px'>If you’re previewing this in Outlook/Teams and the page looks empty, scroll here — this static view will still show the content.</p>
+<details open><summary tabindex='0'><div class='q'>Account</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I cannot upload my passport copy; it shows a duplicate passport copy error. What does this mean?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>This means that you have already registered for an account previously with the same passport.</p>
+<p style='margin:0 0 8px'>If you have forgotten your password, reset it using the Forgot Password option on the homepage.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I have log in issues – Forgot my Username &amp; Password / Change my Email ID &amp; Phone number.</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If you’ve forgotten your password, go to Cruisecareers.in and click Forgot Password to reset it.</p>
+<p style='margin:0 0 8px'>To update your contact details, log in, go to Dashboard, click My Profile, and update your contact information.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I am unable to complete 100% of my profile information on CruiseCareers.</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>To ensure 100% completion of your profile, ensure all required fields are filled and all mandatory documents are uploaded.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Application Status</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>My application status shows “Shortlisted,” but I haven’t received any response. What does this mean?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>This could mean that we presently do not have any vacancies for this position and have placed you in our Talent Pool.</p>
+<p style='margin:0 0 8px'>As soon as a position is available, we will get in touch with you.</p>
+<p style='margin:0 0 8px'>Alternatively, it could also mean we were unable to contact you for an interview date — please ensure your contact details are current and updated.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>What does “Pending Brand Approval” mean in my application status?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>This means your application is still under review or has been forwarded to operations for further interviews or assessment.</p>
+<p style='margin:0 0 8px'>Please keep checking your email and dashboard for updates.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Applications</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I changed my mind and want to apply for another position. Can I apply for multiple jobs?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>No — you can only apply for one job at a time.</p>
+<p style='margin:0 0 8px'>To apply for another position, withdraw your current application first:</p>
+<ul>
+<li>Log in to Cruisecareers.in</li>
+<li>Go to Applied Jobs</li>
+<li>Click Withdraw Application</li>
+</ul></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I applied for a position and my profile is also more than 80% complete, but I haven’t received any message.</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Our recruiters will contact you when vacancies match your profile.</p>
+<p style='margin:0 0 8px'>If shortlisted, you will receive an email invitation for a personal interview.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Assessments</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I am unable to perform my self‑assessment (not received / page not responding / unable to scroll down).</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If you have not received the assessments, it could mean there are no assessments ready for the position you have applied for — no action required currently.</p>
+<p style='margin:0 0 8px'>Additionally, close all browser windows, clear cache and cookies, then re‑login.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I have not received any mail regarding my English Language test. How/Where can I find it?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Check your email spam / junk folder for any communication.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Career Management</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I am already working for a brand managed by CSSI but I need to change my brand. Is that possible?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>In most cases, you will first need to resign, serve a cooling-off period, and then go through the entire recruitment process again (including interviews/assessments).</p>
+<p style='margin:0 0 8px'>Additionally, HR clearance from your previous employer will be required.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>What is the career progression / promotion policy? Can I apply for a promotion?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Promotions are solely based on onboard performance appraisal.</p>
+<p style='margin:0 0 8px'>These are handled by the shoreside operations department overseas (not CSSI).</p>
+<p style='margin:0 0 8px'>You cannot ‘apply’ for a promotion — your performance should speak for itself.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Communication</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I received an SMS regarding my shortlisting, but I have still not received any mail.</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Check your email spam / junk folder for any communication.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Documents</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I have a joining date. When will I get my joining documents like contract and flight tickets?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>You will receive your contract (Seafarers Employment Agreement) up to 30 days in advance — you should sign and return it within 3 days.</p>
+<p style='margin:0 0 8px'>Other documents such as flight tickets will follow.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>How/When do I fill in the EIF form?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>You can fill the EIF (Employment Information Form) after you have been selected and have e‑signed your Offer Letter.</p>
+<p style='margin:0 0 8px'>You will receive an EIF notification on your screen as soon as you log in — follow the instructions to complete it.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Employee ID</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>When/How can I get my Employee ID?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Your employee ID will be generated after completing the EIF form and e‑signing both your offer letter and job description.</p>
+<p style='margin:0 0 8px'>Once generated, it will be emailed to you and will also be visible in your Cruisecareers.in profile.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Fees</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>Are there any charges to apply for a job or recruitment process with CSSI?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>All CSSI recruitment services are completely free of charge.</p>
+<p style='margin:0 0 8px'>There are no charges at any stage of the recruitment process.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Getting Started</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>How do I apply for a job on CruiseCareers?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>How to apply:</p>
+<ul>
+<li>Sign up at Cruisecareers.in with your email and password.</li>
+<li>Confirm your email by clicking the verification link.</li>
+<li>Complete your profile with passport, CV, and all required details.</li>
+<li>Browse and apply for jobs once your profile is 100% complete.</li>
+</ul></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Interviews</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>Can I drop in for a Walk‑in Interview at CSSI?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>At present all our interviews are by appointment only. There are no walk-in interviews being conducted.</p>
+<p style='margin:0 0 8px'>If you have applied, complete the assigned assessments and ensure your profile is at least 80% complete.</p>
+<p style='margin:0 0 8px'>Our team will review your application and, if suitable, invite you to the office for an interview.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I could not turn up for an interview on the assigned date and time. Can I reschedule?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If possible, we will reschedule your interview for the next available date.</p>
+<p style='margin:0 0 8px'>However, please let us know beforehand if you are unable to make it for the interview.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Jobs &amp; Eligibility</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>How do I find a job suited for my profile and experience?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>All jobs with immediate requirements are listed under Hot Jobs.</p>
+<p style='margin:0 0 8px'>Select your desired position and apply once your profile is complete.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>What are the criteria for joining a Cruise Line?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Hiring requirements:</p>
+<ul>
+<li>Age: Minimum 18–21 years (varies by brand).</li>
+<li>Education: Completed 10th grade / 10 years of schooling / SSC.</li>
+<li>Experience: At least 12 months in the same position you’re applying for.</li>
+</ul></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I want to apply for a role not listed under Hot Jobs. What should I do?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If your desired role isn’t listed, it’s currently unavailable.</p>
+<p style='margin:0 0 8px'>Go to Find Jobs, select the position, and click Notify Me to receive an email alert when it opens.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Medical</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I was unable to complete my PEME within the prescribed time period. How can I reschedule it?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If you wish to reschedule your PEME appointment, please speak to our Medical Team on 079425 29292 and select Medical from the IVR menu.</p></div>
+<div class='tools'>
+<a href="tel:+917942529292">Call Medical Team</a>
+</div>
+</details>
+<details><summary tabindex='0'><div class='q'>Where can I find PEME centers?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Medical centers are listed via a link in your offer letter.</p>
+<p style='margin:0 0 8px'>You can complete your PEME at a center closest to your residence.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Recruitment → Onboarding</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>What are the stages from recruitment to the onboarding process?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Once you are selected, you will receive an Offer Letter via Cruisecareers.in and must e‑sign within 48 hours. Steps to complete:</p>
+<ul>
+<li>Log in to Cruisecareers.in and navigate to My Tasks.</li>
+<li>Open and e‑sign your Offer Letter and Job Description.</li>
+<li>Complete and submit the EIF Form.</li>
+<li>Continue monitoring My Tasks for further instructions.</li>
+</ul>
+<p style='margin:0 0 8px'>After submitting the EIF, your employee number will be generated. You must then complete PEME, background verification, employer reference check, STCW 2010 courses, Indian CDC, SID, and Visa as outlined in your Conditional Offer Letter within the prescribed timeframe.</p>
+<p style='margin:0 0 8px'>Upon completion of all formalities, you will be contacted by our Onboarding team once a joining date has been identified.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>I have signed the Offer Letter, Job Description, and completed the EIF. What happens next?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>The CSSI team will generate your employee ID within 7 days. Next steps include:</p>
+<ul>
+<li>Completing background and employer reference checks via ATTESTR (respond promptly to their emails).</li>
+<li>Completing your medical assessment within 7 days using the PEME link in your offer letter.</li>
+<li>Enrolling in STCW 2010 courses if not already done. Use only DG Shipping certified Marine Training Institutes.</li>
+<li>Monitoring My Tasks on your Dashboard for new assignments.</li>
+</ul></div>
+<div class='tools'>
+<a href="https://bit.ly/DGMTI" target="_blank" rel="noopener noreferrer">DGMTI link</a>
+</div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Rehire</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I was previously employed onboard a Carnival brand ship. What documents are needed for the rehire?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If you were previously employed with a Carnival brand and wish to rejoin after a career break, use the rehire support link and fill in your details.</p>
+<p style='margin:0 0 8px'>Our Employee Relations team will check your details and reply.</p>
+<p style='margin:0 0 8px'>Please note you cannot apply for rehire if your exit from the company was on disciplinary grounds or breaking contract.</p></div>
+<div class='tools'>
+<a href="https://bit.ly/ersupport" target="_blank" rel="noopener noreferrer">Rehire support</a>
+</div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Status &amp; Planning</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I have all documents ready and am waiting for my joining date. What should I do?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>We encourage you to continue to work with your current organization till you hear from the onboarding team about your confirmed joining date.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Technical Issues</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I am unable to apply for jobs on the website (cooling off period / apply button not working / errors).</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Try these quick fixes first:</p>
+<ul>
+<li>Clear your browser cache and cookies</li>
+<li>Try a different browser or device</li>
+<li>Check your internet connection</li>
+<li>Log out and log back in</li>
+</ul>
+<p style='margin:0 0 8px'>Cooling-off period: If your previous job application was declined, you may need to wait before you’re eligible to reapply. The site will show this when you try applying again.</p>
+<p style='margin:0 0 8px'>Apply button not working: usually means the position is closed — please check Hot Jobs for current openings.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Training</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I have been selected for Costa Cruises. When will my training at CAI Hyderabad begin?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>You will receive an email from our training coordinator if your brand/rank requires this training.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Travel &amp; Joining</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I have an issue regarding my flight tickets (not received / cancelled / timing issues).</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Please email your brand Logistics Coordinator / Compliance Team (specific to your selected brand/company) with your query.</p>
+<p style='margin:0 0 8px'>Don’t forget to mention your name, Emp ID, ship name, and joining date.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>Can I reschedule / cancel / postpone / bring forward my joining date?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>This is highly unlikely.</p>
+<p style='margin:0 0 8px'>Requests depend on the reason.</p>
+<p style='margin:0 0 8px'>Please email your brand Logistics Coordinator / Compliance Team with your query and details.</p></div>
+</details>
+<details><summary tabindex='0'><div class='q'>My ship joining date got cancelled due to operational reasons. What next?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>If your joining date has been cancelled, our onboarding team will contact you with further joining information as and when available.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Verification</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>I received an Offer Letter but was not part of any interview. Is this legitimate?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Most likely this is a fake job offer letter.</p>
+<p style='margin:0 0 8px'>If you are unsure, use the verification link and submit your details. Our team will respond within 48 hours.</p></div>
+<div class='tools'>
+<a href="https://bit.ly/stopjobscam" target="_blank" rel="noopener noreferrer">Verify offer letter</a>
+</div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Visa</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>How do I know which visa to apply for and when?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Once you receive your employee ID, the CSSI Visa team will contact you and provide information on how you can apply with detailed user guides.</p></div>
+</details>
+</div></details>
+<details open><summary tabindex='0'><div class='q'>Visas</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'>
+<details><summary tabindex='0'><div class='q'>My US C1D Visa was rejected. Can I reapply for non‑US based ships?</div><div class='chev' aria-hidden='true'></div></summary>
+<div class='a'><p style='margin:0 0 8px'>Yes — you may apply.</p>
+<p style='margin:0 0 8px'>We will evaluate your profile for cruise brands operating outside US waters that don’t require US visas.</p>
+<p style='margin:0 0 8px'>Please be patient for positions to open up.</p></div>
+</details>
+</div></details>
+</div></section>
+
+    <footer>
+      <div class="notice">
+        <strong>Important:</strong> CSSI recruitment services are free of charge. There are no charges at any stage of the recruitment process.
+      </div>
+      <p style="margin:12px 0 0">
+        <span class="muted">Offer letter verification:</span>
+        <a href="https://bit.ly/stopjobscam" target="_blank" rel="noopener noreferrer">https://bit.ly/stopjobscam</a>
+      </p>
+      <p style="margin:8px 0 0">
+        <span class="muted">Rehire support:</span>
+        <a href="https://bit.ly/ersupport" target="_blank" rel="noopener noreferrer">https://bit.ly/ersupport</a>
+      </p>
+    </footer>
+  </div>
+
+<script>
+  const FAQS = [
+    { category:"Getting Started", q:"How do I apply for a job on CruiseCareers?",
+      a:[
+        "How to apply:",
+        ["Sign up at Cruisecareers.in with your email and password.",
+         "Confirm your email by clicking the verification link.",
+         "Complete your profile with passport, CV, and all required details.",
+         "Browse and apply for jobs once your profile is 100% complete."]
+      ],
+      tags:["apply","sign up","profile","cruisecareers"]
+    },
+    { category:"Jobs & Eligibility", q:"How do I find a job suited for my profile and experience?",
+      a:["All jobs with immediate requirements are listed under Hot Jobs.","Select your desired position and apply once your profile is complete."],
+      tags:["hot jobs","find jobs"]
+    },
+    { category:"Jobs & Eligibility", q:"What are the criteria for joining a Cruise Line?",
+      a:["Hiring requirements:",
+         ["Age: Minimum 18–21 years (varies by brand).",
+          "Education: Completed 10th grade / 10 years of schooling / SSC.",
+          "Experience: At least 12 months in the same position you’re applying for."]],
+      tags:["criteria","age","education","experience"]
+    },
+    { category:"Applications", q:"I changed my mind and want to apply for another position. Can I apply for multiple jobs?",
+      a:["No — you can only apply for one job at a time.",
+         "To apply for another position, withdraw your current application first:",
+         ["Log in to Cruisecareers.in","Go to Applied Jobs","Click Withdraw Application"]],
+      tags:["withdraw","multiple jobs","applied jobs"]
+    },
+    { category:"Visas", q:"My US C1D Visa was rejected. Can I reapply for non‑US based ships?",
+      a:["Yes — you may apply.","We will evaluate your profile for cruise brands operating outside US waters that don’t require US visas.","Please be patient for positions to open up."],
+      tags:["c1d","c1/d","visa rejected","non-us"]
+    },
+    { category:"Technical Issues", q:"I am unable to apply for jobs on the website (cooling off period / apply button not working / errors).",
+      a:[
+        "Try these quick fixes first:",
+        ["Clear your browser cache and cookies","Try a different browser or device","Check your internet connection","Log out and log back in"],
+        "Cooling-off period: If your previous job application was declined, you may need to wait before you’re eligible to reapply. The site will show this when you try applying again.",
+        "Apply button not working: usually means the position is closed — please check Hot Jobs for current openings."
+      ],
+      tags:["cooling off","apply button","errors","cache","cookies"]
+    },
+    { category:"Jobs & Eligibility", q:"I want to apply for a role not listed under Hot Jobs. What should I do?",
+      a:["If your desired role isn’t listed, it’s currently unavailable.","Go to Find Jobs, select the position, and click Notify Me to receive an email alert when it opens."],
+      tags:["notify me","find jobs","hot jobs"]
+    },
+    { category:"Fees", q:"Are there any charges to apply for a job or recruitment process with CSSI?",
+      a:["All CSSI recruitment services are completely free of charge.","There are no charges at any stage of the recruitment process."],
+      tags:["fees","charges","free"]
+    },
+    { category:"Travel & Joining", q:"I have an issue regarding my flight tickets (not received / cancelled / timing issues).",
+      a:["Please email your brand Logistics Coordinator / Compliance Team (specific to your selected brand/company) with your query.",
+         "Don’t forget to mention your name, Emp ID, ship name, and joining date."],
+      tags:["flight tickets","logistics","compliance"]
+    },
+    { category:"Travel & Joining", q:"Can I reschedule / cancel / postpone / bring forward my joining date?",
+      a:["This is highly unlikely.","Requests depend on the reason.","Please email your brand Logistics Coordinator / Compliance Team with your query and details."],
+      tags:["reschedule","postpone","joining date"]
+    },
+    { category:"Travel & Joining", q:"My ship joining date got cancelled due to operational reasons. What next?",
+      a:["If your joining date has been cancelled, our onboarding team will contact you with further joining information as and when available."],
+      tags:["cancelled","operational reasons","onboarding"]
+    },
+    { category:"Career Management", q:"I am already working for a brand managed by CSSI but I need to change my brand. Is that possible?",
+      a:["In most cases, you will first need to resign, serve a cooling-off period, and then go through the entire recruitment process again (including interviews/assessments).",
+         "Additionally, HR clearance from your previous employer will be required."],
+      tags:["brand change","hr clearance","cooling off"]
+    },
+    { category:"Career Management", q:"What is the career progression / promotion policy? Can I apply for a promotion?",
+      a:["Promotions are solely based on onboard performance appraisal.","These are handled by the shoreside operations department overseas (not CSSI).",
+         "You cannot ‘apply’ for a promotion — your performance should speak for itself."],
+      tags:["promotion","career progression","appraisal"]
+    },
+    { category:"Documents", q:"I have a joining date. When will I get my joining documents like contract and flight tickets?",
+      a:["You will receive your contract (Seafarers Employment Agreement) up to 30 days in advance — you should sign and return it within 3 days.",
+         "Other documents such as flight tickets will follow."],
+      tags:["contract","sea","flight tickets","documents"]
+    },
+    { category:"Documents", q:"How/When do I fill in the EIF form?",
+      a:["You can fill the EIF (Employment Information Form) after you have been selected and have e‑signed your Offer Letter.",
+         "You will receive an EIF notification on your screen as soon as you log in — follow the instructions to complete it."],
+      tags:["EIF","employment information form","offer letter"]
+    },
+    { category:"Verification", q:"I received an Offer Letter but was not part of any interview. Is this legitimate?",
+      a:["Most likely this is a fake job offer letter.",
+         "If you are unsure, use the verification link and submit your details. Our team will respond within 48 hours."],
+      links:[{label:"Verify offer letter", url:"https://bit.ly/stopjobscam"}],
+      tags:["fake offer","offer letter","verification"]
+    },
+    { category:"Rehire", q:"I was previously employed onboard a Carnival brand ship. What documents are needed for the rehire?",
+      a:["If you were previously employed with a Carnival brand and wish to rejoin after a career break, use the rehire support link and fill in your details.",
+         "Our Employee Relations team will check your details and reply.",
+         "Please note you cannot apply for rehire if your exit from the company was on disciplinary grounds or breaking contract."],
+      links:[{label:"Rehire support", url:"https://bit.ly/ersupport"}],
+      tags:["rehire","employee relations","disciplinary"]
+    },
+    { category:"Status & Planning", q:"I have all documents ready and am waiting for my joining date. What should I do?",
+      a:["We encourage you to continue to work with your current organization till you hear from the onboarding team about your confirmed joining date."],
+      tags:["waiting","joining date","documents"]
+    },
+    { category:"Application Status", q:"My application status shows “Shortlisted,” but I haven’t received any response. What does this mean?",
+      a:["This could mean that we presently do not have any vacancies for this position and have placed you in our Talent Pool.",
+         "As soon as a position is available, we will get in touch with you.",
+         "Alternatively, it could also mean we were unable to contact you for an interview date — please ensure your contact details are current and updated."],
+      tags:["shortlisted","talent pool","vacancies"]
+    },
+    { category:"Interviews", q:"Can I drop in for a Walk‑in Interview at CSSI?",
+      a:["At present all our interviews are by appointment only. There are no walk-in interviews being conducted.",
+         "If you have applied, complete the assigned assessments and ensure your profile is at least 80% complete.",
+         "Our team will review your application and, if suitable, invite you to the office for an interview."],
+      tags:["walk-in","appointment","80%"]
+    },
+    { category:"Interviews", q:"I could not turn up for an interview on the assigned date and time. Can I reschedule?",
+      a:["If possible, we will reschedule your interview for the next available date.",
+         "However, please let us know beforehand if you are unable to make it for the interview."],
+      tags:["reschedule interview","missed interview"]
+    },
+    { category:"Communication", q:"I received an SMS regarding my shortlisting, but I have still not received any mail.",
+      a:["Check your email spam / junk folder for any communication."],
+      tags:["sms","spam","junk"]
+    },
+    { category:"Recruitment → Onboarding", q:"What are the stages from recruitment to the onboarding process?",
+      a:[
+        "Once you are selected, you will receive an Offer Letter via Cruisecareers.in and must e‑sign within 48 hours. Steps to complete:",
+        ["Log in to Cruisecareers.in and navigate to My Tasks.",
+         "Open and e‑sign your Offer Letter and Job Description.",
+         "Complete and submit the EIF Form.",
+         "Continue monitoring My Tasks for further instructions."],
+        "After submitting the EIF, your employee number will be generated. You must then complete PEME, background verification, employer reference check, STCW 2010 courses, Indian CDC, SID, and Visa as outlined in your Conditional Offer Letter within the prescribed timeframe.",
+        "Upon completion of all formalities, you will be contacted by our Onboarding team once a joining date has been identified."
+      ],
+      tags:["my tasks","onboarding","peme","stcw","cdc","sid","visa"]
+    },
+    { category:"Applications", q:"I applied for a position and my profile is also more than 80% complete, but I haven’t received any message.",
+      a:["Our recruiters will contact you when vacancies match your profile.",
+         "If shortlisted, you will receive an email invitation for a personal interview."],
+      tags:["80%","vacancies","recruiters"]
+    },
+    { category:"Recruitment → Onboarding", q:"I have signed the Offer Letter, Job Description, and completed the EIF. What happens next?",
+      a:[
+        "The CSSI team will generate your employee ID within 7 days. Next steps include:",
+        ["Completing background and employer reference checks via ATTESTR (respond promptly to their emails).",
+         "Completing your medical assessment within 7 days using the PEME link in your offer letter.",
+         "Enrolling in STCW 2010 courses if not already done. Use only DG Shipping certified Marine Training Institutes.",
+         "Monitoring My Tasks on your Dashboard for new assignments."]
+      ],
+      links:[{label:"DGMTI link", url:"https://bit.ly/DGMTI"}],
+      tags:["employee id","attestr","peme","stcw","my tasks"]
+    },
+    { category:"Application Status", q:"What does “Pending Brand Approval” mean in my application status?",
+      a:["This means your application is still under review or has been forwarded to operations for further interviews or assessment.",
+         "Please keep checking your email and dashboard for updates."],
+      tags:["pending brand approval","status"]
+    },
+    { category:"Assessments", q:"I am unable to perform my self‑assessment (not received / page not responding / unable to scroll down).",
+      a:["If you have not received the assessments, it could mean there are no assessments ready for the position you have applied for — no action required currently.",
+         "Additionally, close all browser windows, clear cache and cookies, then re‑login."],
+      tags:["assessment","scroll","cache"]
+    },
+    { category:"Assessments", q:"I have not received any mail regarding my English Language test. How/Where can I find it?",
+      a:["Check your email spam / junk folder for any communication."],
+      tags:["english test","spam","junk"]
+    },
+    { category:"Medical", q:"I was unable to complete my PEME within the prescribed time period. How can I reschedule it?",
+      a:["If you wish to reschedule your PEME appointment, please speak to our Medical Team on 079425 29292 and select Medical from the IVR menu."],
+      links:[{label:"Call Medical Team", url:"tel:+917942529292"}],
+      tags:["peme","reschedule","medical team"]
+    },
+    { category:"Medical", q:"Where can I find PEME centers?",
+      a:["Medical centers are listed via a link in your offer letter.",
+         "You can complete your PEME at a center closest to your residence."],
+      tags:["peme centers","offer letter"]
+    },
+    { category:"Training", q:"I have been selected for Costa Cruises. When will my training at CAI Hyderabad begin?",
+      a:["You will receive an email from our training coordinator if your brand/rank requires this training."],
+      tags:["costa","cai hyderabad","training"]
+    },
+    { category:"Account", q:"I cannot upload my passport copy; it shows a duplicate passport copy error. What does this mean?",
+      a:["This means that you have already registered for an account previously with the same passport.",
+         "If you have forgotten your password, reset it using the Forgot Password option on the homepage."],
+      tags:["duplicate passport","forgot password"]
+    },
+    { category:"Visa", q:"How do I know which visa to apply for and when?",
+      a:["Once you receive your employee ID, the CSSI Visa team will contact you and provide information on how you can apply with detailed user guides."],
+      tags:["visa","employee id"]
+    },
+    { category:"Account", q:"I have log in issues – Forgot my Username & Password / Change my Email ID & Phone number.",
+      a:["If you’ve forgotten your password, go to Cruisecareers.in and click Forgot Password to reset it.",
+         "To update your contact details, log in, go to Dashboard, click My Profile, and update your contact information."],
+      tags:["login","forgot password","my profile","phone"]
+    },
+    { category:"Account", q:"I am unable to complete 100% of my profile information on CruiseCareers.",
+      a:["To ensure 100% completion of your profile, ensure all required fields are filled and all mandatory documents are uploaded."],
+      tags:["profile 100%","documents"]
+    },
+    { category:"Employee ID", q:"When/How can I get my Employee ID?",
+      a:["Your employee ID will be generated after completing the EIF form and e‑signing both your offer letter and job description.",
+         "Once generated, it will be emailed to you and will also be visible in your Cruisecareers.in profile."],
+      tags:["employee id","eif","e-sign"]
+    }
+  ];
+
+  const slugify = (s) => s.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"").slice(0,80);
+  const el = (tag, attrs={}, children=[]) => {
+    const node = document.createElement(tag);
+    for (const [k,v] of Object.entries(attrs)) {
+      if (k === "class") node.className = v;
+      else if (k === "html") node.innerHTML = v;
+      else if (k.startsWith("on") && typeof v === "function") node.addEventListener(k.slice(2), v);
+      else node.setAttribute(k, v);
+    }
+    for (const c of children) node.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+    return node;
+  };
+  const unique = (arr) => Array.from(new Set(arr));
+
+  const state = { query:"", categoriesOn: new Set() };
+  const cats = unique(FAQS.map(x => x.category)).sort((a,b)=>a.localeCompare(b));
+  const countTotal = document.getElementById("countTotal");
+  const countShown = document.getElementById("countShown");
+  const chipBar = document.getElementById("chipBar");
+  const faqRoot = document.getElementById("faqRoot");
+  const searchInput = document.getElementById("searchInput");
+  countTotal.textContent = String(FAQS.length);
+
+  function buildChips(){
+    chipBar.innerHTML = "";
+    chipBar.appendChild(el("button",{
+      class:"chip", type:"button",
+      "aria-pressed": state.categoriesOn.size===0 ? "true":"false",
+      onclick:()=>{ state.categoriesOn.clear(); syncChips(); render(); }
+    },["All"]));
+    for (const c of cats){
+      chipBar.appendChild(el("button",{
+        class:"chip", type:"button",
+        "aria-pressed": state.categoriesOn.has(c) ? "true":"false",
+        onclick:()=>{ state.categoriesOn.has(c)?state.categoriesOn.delete(c):state.categoriesOn.add(c); syncChips(); render(); }
+      },[c]));
+    }
+  }
+  function syncChips(){
+    chipBar.querySelectorAll(".chip").forEach(btn=>{
+      const label = btn.textContent.trim();
+      if (label==="All") btn.setAttribute("aria-pressed", state.categoriesOn.size===0 ? "true":"false");
+      else btn.setAttribute("aria-pressed", state.categoriesOn.has(label) ? "true":"false");
+    });
+  }
+  function matches(faq){
+    if (state.categoriesOn.size>0 && !state.categoriesOn.has(faq.category)) return false;
+    const q = state.query.trim().toLowerCase();
+    if (!q) return true;
+    const hay = [
+      faq.category, faq.q,
+      ...(faq.tags||[]),
+      ...(faq.a||[]).flatMap(x=>Array.isArray(x)?x:[x]),
+      ...(faq.links||[]).flatMap(l=>[l.label, l.url])
+    ].join(" ").toLowerCase();
+    const tokens = q.split(/\s+/).filter(Boolean);
+    return tokens.every(t => hay.includes(t));
+  }
+
+  function render(){
+    faqRoot.innerHTML = "";
+    const results = FAQS.filter(matches);
+    countShown.textContent = String(results.length);
+
+    if (!results.length){
+      faqRoot.appendChild(el("div",{class:"empty"},["No matches. Try a different keyword (e.g., EIF, PEME, Hot Jobs, employee ID)."]));
+      return;
+    }
+
+    const byCat = new Map();
+    for (const item of results){
+      if (!byCat.has(item.category)) byCat.set(item.category,[]);
+      byCat.get(item.category).push(item);
+    }
+
+    for (const [cat, items] of Array.from(byCat.entries()).sort((a,b)=>a[0].localeCompare(b[0]))) {
+      const card = el("section",{class:"card","data-cat":cat});
+      const head = el("div",{class:"cardHead"},[
+        el("div",{},[
+          el("div",{class:"cat"},[cat]),
+          el("h2",{class:"cardTitle"},[cat])
+        ])
+      ]);
+      const body = el("div",{class:"cardBody"});
+
+      for (const faq of items){
+        const id = `${slugify(cat)}-${slugify(faq.q)}`;
+        const details = el("details",{"data-qid":id});
+        const summary = el("summary",{tabindex:"0"},[
+          el("div",{class:"q",id},[faq.q]),
+          el("div",{class:"chev","aria-hidden":"true"})
+        ]);
+
+        const answer = el("div",{class:"a"});
+        for (const part of faq.a){
+          if (Array.isArray(part)){
+            const ul = el("ul");
+            for (const li of part) ul.appendChild(el("li",{},[li]));
+            answer.appendChild(ul);
+          } else {
+            answer.appendChild(el("p",{style:"margin:0 0 8px"},[part]));
+          }
+        }
+
+        const tools = el("div",{class:"tools"},[
+          el("a",{href:`#${id}`,title:"Deep link to this question"},["# Link"]),
+          el("a",{
+            href:"#", title:"Copy deep link",
+            onclick:(e)=>{
+              e.preventDefault();
+              const url = `${location.origin}${location.pathname}#${id}`;
+              (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+                .then(()=>{ e.target.textContent="Copied!"; setTimeout(()=>e.target.textContent="Copy link",900); })
+                .catch(()=>prompt("Copy this link:", url));
+            }
+          },["Copy link"])
+        ]);
+
+        if (faq.links && faq.links.length){
+          for (const l of faq.links){
+            const attrs = { href:l.url, title:l.url };
+            if (String(l.url).startsWith("http")){
+              attrs.target = "_blank";
+              attrs.rel = "noopener noreferrer";
+            }
+            tools.appendChild(el("a", attrs, [l.label]));
+          }
+        }
+
+        details.appendChild(summary);
+        details.appendChild(answer);
+        details.appendChild(tools);
+        body.appendChild(details);
+      }
+
+      card.appendChild(head);
+      card.appendChild(body);
+      faqRoot.appendChild(card);
+    }
+
+    openFromHash();
+  }
+
+  function openFromHash(){
+    const hash = decodeURIComponent(location.hash||"").replace(/^#/,"");
+    if (!hash) return;
+    const target = faqRoot.querySelector(`details[data-qid="${CSS.escape(hash)}"]`);
+    if (target){
+      target.open = true;
+      setTimeout(()=>{
+        const s = target.querySelector("summary");
+        if (s){ s.scrollIntoView({behavior:"smooth", block:"center"}); s.focus(); }
+      },50);
+    }
+  }
+
+  document.getElementById("expandAllBtn").addEventListener("click",()=>faqRoot.querySelectorAll("details").forEach(d=>d.open=true));
+  document.getElementById("collapseAllBtn").addEventListener("click",()=>faqRoot.querySelectorAll("details").forEach(d=>d.open=false));
+  document.getElementById("resetBtn").addEventListener("click",()=>{
+    state.query=""; state.categoriesOn.clear(); searchInput.value="";
+    buildChips(); render(); history.replaceState(null,"",location.pathname); searchInput.focus();
+  });
+  searchInput.addEventListener("input",(e)=>{ state.query=e.target.value||""; render(); });
+  window.addEventListener("keydown",(e)=>{ if (e.key==="/" && document.activeElement!==searchInput){ e.preventDefault(); searchInput.focus(); } });
+  window.addEventListener("hashchange", openFromHash);
+
+  buildChips();
+  render();
+// Hide static fallback if JS is running
+const fb=document.getElementById('staticFallback'); if(fb) fb.style.display='none';
+</script>
+</body>
+</html>
